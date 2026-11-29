@@ -1,6 +1,6 @@
 streamlit
 pandas
 plotly
-from google import genai
+google-genai>=1.0.0
 openpyxl
 tabulate
